@@ -129,10 +129,12 @@
 .fn-btn{position:absolute;z-index:5;bottom:calc(var(--u)*1.6);left:50%;transform:translateX(-50%);margin:0;white-space:nowrap}
 
 @media (max-width:760px){
-#quest{padding-left:3vw;padding-right:3vw}
-#quest .mirror::before{display:none}
-#quest .qwrap{margin-top:0;margin-bottom:6vw}
-.qstage{--u:2.5cqw;aspect-ratio:auto;min-height:min(1000px,236vw)}
+#quest{padding-left:calc(30px + 6px);padding-right:calc(30px + 6px)}
+#quest .qwrap{--fw:30px;margin-top:34px;margin-bottom:60px}
+.qstage{--u:2.5cqw;aspect-ratio:auto}
+.qsc.on{position:relative;inset:auto;min-height:min(900px,205vw)}
+#s-start,#s-hero,#s-final{padding-bottom:calc(var(--u)*5)}
+#s-choose{padding-bottom:calc(var(--u)*4)}
 #s-start{flex-direction:column;justify-content:flex-start;padding:calc(var(--u)*2) calc(var(--u)*3) calc(var(--u)*3);gap:calc(var(--u)*1.5)}
 .st-hero{flex:0 0 auto;height:calc(var(--u)*46);width:100%}
 .st-panel{flex:0 1 auto;margin:0;width:100%}
